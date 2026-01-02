@@ -1,11 +1,11 @@
-# ✋ Virtual Air Drawing using Hand Gesture Recognition
+#  Virtual Air Drawing using Hand Gesture Recognition
 
 A real-time **Computer Vision + Machine Learning** project that allows users to **draw or write in the air using finger movements**, without touching the screen or using a mouse.  
 The system uses a webcam to detect hand gestures and displays the drawing directly on the screen.
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 This project implements a **touchless air drawing system** using **hand gesture recognition**.  
 It tracks the user’s hand landmarks in real time and maps finger movements to drawing actions on a virtual canvas.
@@ -14,18 +14,18 @@ The application is built using **Python, OpenCV, and MediaPipe**, making it ligh
 
 ---
 
-## 🎯 Features
+##  Features
 
-- ☝️ Draw using **index finger**
-- ✌️ Pause drawing using **index + middle finger**
-- ✊ Clear the canvas using **fist gesture**
-- 🤚 Change drawing color using **all fingers**
-- 🎥 Real-time webcam-based interaction
-- 🧠 ML-based hand landmark detection (MediaPipe)
+-  Draw using **index finger**
+-  Pause drawing using **index + middle finger**
+   Clear the canvas using **fist gesture**
+-  Change drawing color using **all fingers**
+-  Real-time webcam-based interaction
+-  ML-based hand landmark detection (MediaPipe)
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - **Python**
 - **OpenCV**
@@ -35,7 +35,7 @@ The application is built using **Python, OpenCV, and MediaPipe**, making it ligh
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 virtual-air-drawing/
 │
@@ -49,7 +49,7 @@ virtual-air-drawing/
 
 ---
 
-## ⚙️ Installation & Setup
+##  Installation & Setup
 
 ### 1️⃣ Clone the Repository
 ```bash
@@ -67,11 +67,11 @@ python main.py
 ```
 ---
 ## Gesture Controls
-Gesture	Action
-☝️ Index finger	Draw
-✌️ Index + Middle finger	Pause drawing
-✊ Fist	Clear screen
-🤚 All fingers	Change color
+ -Gesture	Action
+ -Index finger	Draw
+ -Index + Middle finger	Pause drawing
+ -Fist	Clear screen
+ -All fingers	Change color
 
 ---
 
@@ -89,7 +89,7 @@ Educational and demo applications
 
 ---
 
-## 🔮 Future Enhancements
+##  Future Enhancements
 
 Air-writing to text conversion (OCR)
 
